@@ -1,0 +1,20 @@
+Time=0   | A=0101 | B=0011 | Cin=0 | Sum=1000 | Cout=0
+Time=10  | A=0111 | B=0010 | Cin=0 | Sum=1001 | Cout=0
+Time=20  | A=1001 | B=0110 | Cin=0 | Sum=1111 | Cout=0
+Time=30  | A=1111 | B=0001 | Cin=0 | Sum=0000 | Cout=1
+Time=40  | A=1111 | B=1111 | Cin=0 | Sum=1110 | Cout=1
+Time=50  | A=0101 | B=0011 | Cin=1 | Sum=1001 | Cout=0
+Time=60  | A=0000 | B=0000 | Cin=0 | Sum=0000 | Cout=0
+Time=70  | A=1010 | B=0101 | Cin=0 | Sum=1111 | Cout=0
+Time=80  | A=1000 | B=1000 | Cin=0 | Sum=0000 | Cout=1
+
+--------------------------------------------
+4-Bit Ripple Carry Adder Simulation Done.
+--------------------------------------------
+A    = 1111
+B    = 0001
+Cin  = 0
+
+Sum  = 0000
+Cout = 1
+Cout Sum = 10000
